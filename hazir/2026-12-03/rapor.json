@@ -1,0 +1,437 @@
+{
+ "tarih": "2026-12-03",
+ "gun": "Perşembe 3 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 334,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Cenk Erdoğan & Antonio Forcione",
+     "saat": "21:00",
+     "mekan": "Babylon",
+     "mekan_anahtar": "babylon"
+    },
+    {
+     "ad": "Öksüzler",
+     "saat": "20:00",
+     "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
+     "mekan_anahtar": "uskudar-kerem-yilmazer-sahnesi"
+    },
+    {
+     "ad": "Başka Bir Yerde (Woanders)",
+     "saat": "20:00",
+     "mekan": "Arter",
+     "mekan_anahtar": "arter"
+    },
+    {
+     "ad": "Siemens Türkiye Opera Yarışması Final Konseri - İstanbul DOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Maviydi Bisikletim",
+     "saat": "20:00",
+     "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+     "mekan_anahtar": "uskudar-musahipzade-celal-sahnesi"
+    },
+    {
+     "ad": "Aile Çay Bahçesi - Müzeyyen",
+     "saat": "20:30",
+     "mekan": "Zorlu PSM - Turkcell Platinum Sahnesi",
+     "mekan_anahtar": "zorlu-psm-turkcell-platinum-sahnesi"
+    },
+    {
+     "ad": "Yenilmez",
+     "saat": "20:00",
+     "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "mekan_anahtar": "muze-gazhane-prof-dr-sevda-sener-sahnesi"
+    },
+    {
+     "ad": "Faust",
+     "saat": "20:30",
+     "mekan": "Alan Kadıköy",
+     "mekan_anahtar": "alan-kadikoy"
+    },
+    {
+     "ad": "Hikmeti Tabiyeci - Hisli Tanık - Tek Kişilik Gösteri",
+     "saat": "20:00",
+     "mekan": "Motto Sahne Kadıköy",
+     "mekan_anahtar": "motto-sahne-kadikoy"
+    },
+    {
+     "ad": "Teoman",
+     "saat": "21:00",
+     "mekan": "Bostancı Gösteri Merkezi",
+     "mekan_anahtar": "bostanci-gosteri-merkezi"
+    },
+    {
+     "ad": "Aşk ve Gurur",
+     "saat": "16:00",
+     "mekan": "Tiyatro Keyfi Lab - Savaş Başar Sahnesi",
+     "mekan_anahtar": "tiyatro-keyfi-lab-savas-basar-sahnesi"
+    },
+    {
+     "ad": "Çalıkuşu",
+     "saat": "20:30",
+     "mekan": "Tiyatro Keyfi Lab - Savaş Başar Sahnesi",
+     "mekan_anahtar": "tiyatro-keyfi-lab-savas-basar-sahnesi"
+    },
+    {
+     "ad": "Çalıkuşu - Kanatları Kalbinde",
+     "saat": "20:00",
+     "mekan": "İBB Şile Kültür Merkezi",
+     "mekan_anahtar": "ibb-sile-kultur-merkezi"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 3,
+      "cizgi": 0,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 1,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 2,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 4,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 5,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 6,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 7,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 8,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 3,
+      "x": 353,
+      "y": 521,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 366,
+      "y": 385,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 407,
+      "y": 548,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 381,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 450,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 703,
+      "y": 800,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 647,
+      "y": 937,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 573,
+      "y": 310,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 415,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 543,
+   "etkinlik": 8,
+   "mekan": 8,
+   "cekirdekte": 5,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Şişli",
+    "Beyoğlu"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.71,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 417,
+   "etkinlik": 6,
+   "mekan": 4,
+   "cekirdekte": 0,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Sarıyer",
+    "Beşiktaş"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.71,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 318,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 2,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Ataşehir"
+   ],
+   "taraf": "sol",
+   "pencere_km": 22.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 113,
+   "etkinlik": 3,
+   "ilce": 3,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "seyrek slayt: diger 3 kayıt (eşik 4); az adaylı gün tasarımı gerekiyor",
+  "02-avrupa-harita-1: içerik alana sığmadı"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 318
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 458,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 461
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 367
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 299
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 139
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 458,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3432,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Başka Bir Yerde (Woanders)",
+   "Siemens Türkiye Opera Yarışması Final Konseri - İstanbul DOB",
+   "Cenk Erdoğan & Antonio Forcione",
+   "Aile Çay Bahçesi - Müzeyyen",
+   "Hikmeti Tabiyeci - Hisli Tanık - Tek Kişilik Gösteri"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "lofi-schmoop.mp3"
+ }
+}
