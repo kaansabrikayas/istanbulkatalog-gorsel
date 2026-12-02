@@ -1,0 +1,476 @@
+{
+ "tarih": "2026-12-05",
+ "gun": "Cumartesi 5 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 331,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Cem Yıldız & Kenzi Bourras (Acid Arab)",
+     "saat": "21:30",
+     "mekan": "Babylon",
+     "mekan_anahtar": "babylon"
+    },
+    {
+     "ad": "Romeo ve Juliet - İstanbul DOB",
+     "saat": "15:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Arınma",
+     "saat": "20:30",
+     "mekan": "Kumbaracı50",
+     "mekan_anahtar": "kumbaraci50"
+    },
+    {
+     "ad": "Eşek Prenses",
+     "saat": "13:00",
+     "mekan": "İstanbul Modern",
+     "mekan_anahtar": "istanbul-modern"
+    },
+    {
+     "ad": "Frank ve Louis",
+     "saat": "15:00",
+     "mekan": "İstanbul Modern",
+     "mekan_anahtar": "istanbul-modern"
+    },
+    {
+     "ad": "Ahmet Aslan",
+     "saat": "20:00",
+     "mekan": "CRR Konser Salonu",
+     "mekan_anahtar": "crr-konser-salonu"
+    },
+    {
+     "ad": "Destan",
+     "saat": "21:30",
+     "mekan": "Kadıköy Sahne",
+     "mekan_anahtar": "kadikoy-sahne"
+    },
+    {
+     "ad": "Örtbas",
+     "saat": "20:30",
+     "mekan": "Moda Sahnesi",
+     "mekan_anahtar": "moda-sahnesi"
+    },
+    {
+     "ad": "Ground Zero Festival",
+     "saat": "13:00",
+     "mekan": "Paribu Art - Ana Sahne",
+     "mekan_anahtar": "paribu-art-ana-sahne"
+    },
+    {
+     "ad": "Flashback 90'lar Türkçe Pop Gecesi",
+     "saat": "22:00",
+     "mekan": "Moda Kayıkhane",
+     "mekan_anahtar": "moda-kayikhane"
+    },
+    {
+     "ad": "Caner Karataş Stand Up",
+     "saat": "19:30",
+     "mekan": "House Of Performance - Alt Sahne",
+     "mekan_anahtar": "house-of-performance-alt-sahne"
+    },
+    {
+     "ad": "Çocuk ve Genç Şefler Mutfak Atölyesi (Dünya Mutfak Gezginleri)",
+     "saat": "16:00",
+     "mekan": "Harmony Gastronomy Academy",
+     "mekan_anahtar": "harmony-gastronomy-academy"
+    },
+    {
+     "ad": "Gallis Galey Greek Night",
+     "saat": "19:00",
+     "mekan": "Lider Club",
+     "mekan_anahtar": "lider-club"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 3,
+      "cizgi": 0,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 1,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 2,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 3,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 4,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 5,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 6,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 3,
+      "x": 338,
+      "y": 613,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 366,
+      "y": 385,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 361,
+      "y": 639,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 396,
+      "y": 637,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 407,
+      "y": 548,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 699,
+      "y": 909,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 654,
+      "y": 947,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 646,
+      "y": 913,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 422,
+      "y": 463,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 512,
+   "etkinlik": 8,
+   "mekan": 5,
+   "cekirdekte": 8,
+   "ad_punto": 34,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.79,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 424,
+   "etkinlik": 6,
+   "mekan": 4,
+   "cekirdekte": 3,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli",
+    "Beşiktaş"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.79,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 332,
+   "etkinlik": 8,
+   "mekan": 8,
+   "cekirdekte": 7,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Kadıköy"
+   ],
+   "taraf": "sol",
+   "pencere_km": 9.0,
+   "uzak": true,
+   "panorama": 1,
+   "kapsama": 0.93,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 292,
+   "etkinlik": 6,
+   "mekan": 4,
+   "cekirdekte": 4,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Ataşehir",
+    "Üsküdar"
+   ],
+   "taraf": "sag",
+   "pencere_km": 9.0,
+   "uzak": true,
+   "panorama": 2,
+   "kapsama": 0.93,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 362,
+   "etkinlik": 14,
+   "ilce": 10,
+   "satir": 116,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "04-anadolu-harita-1: içerik alana sığmadı"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 318
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 466,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 436
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 372
+  },
+  {
+   "dosya": "story-04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 315
+  },
+  {
+   "dosya": "story-05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 283
+  },
+  {
+   "dosya": "story-06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 333
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 466,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 4102,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Cem Yıldız & Kenzi Bourras (Acid Arab)",
+   "Eşek Prenses",
+   "Örtbas",
+   "Romeo ve Juliet - İstanbul DOB",
+   "Frank ve Louis"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "strolling-stripes.mp3"
+ }
+}
