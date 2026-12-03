@@ -1,0 +1,475 @@
+{
+ "tarih": "2026-12-06",
+ "gun": "Pazar 6 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 346,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Küçük Prens - İstanbul DOB",
+     "saat": "13:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Hazine Masal \"Yadigâr\"",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Ayşegül Akımlar ve Akıntılar Arasında: Süprematizm",
+     "saat": "14:00",
+     "mekan": "BlackBox (RHM)",
+     "mekan_anahtar": "blackbox-rhm"
+    },
+    {
+     "ad": "Bakacak Yer Yok",
+     "saat": "15:00",
+     "mekan": "İstanbul Modern",
+     "mekan_anahtar": "istanbul-modern"
+    },
+    {
+     "ad": "Kimsenin Şiddeti",
+     "saat": "17:00",
+     "mekan": "İstanbul Modern",
+     "mekan_anahtar": "istanbul-modern"
+    },
+    {
+     "ad": "Atta Festival: Fikirler Kanatlanıyor",
+     "saat": "13:00",
+     "mekan": "Zorlu PSM - Turkcell Platinum Sahnesi",
+     "mekan_anahtar": "zorlu-psm-turkcell-platinum-sahnesi"
+    },
+    {
+     "ad": "Çöpsüz Dünya",
+     "saat": "13:00",
+     "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "mekan_anahtar": "muze-gazhane-prof-dr-sevda-sener-sahnesi"
+    },
+    {
+     "ad": "Prova",
+     "saat": "20:30",
+     "mekan": "İstanbulimpro Sahne",
+     "mekan_anahtar": "istanbulimpro-sahne"
+    },
+    {
+     "ad": "Doğu Ekspresinde Cinayet",
+     "saat": "20:00",
+     "mekan": "Tiyatro Akla Kara Kadıköy Sahnesi",
+     "mekan_anahtar": "tiyatro-akla-kara-kadikoy-sahnesi"
+    },
+    {
+     "ad": "Benim Şehrim Benim Objektifim (6-9 Yaş)",
+     "saat": "14:00",
+     "mekan": "Borusan Contemporary",
+     "mekan_anahtar": "borusan-contemporary"
+    },
+    {
+     "ad": "Kuşbakışı Şehir (4-6 Yaş) - Yetişkin Eşliğinde",
+     "saat": "12:00",
+     "mekan": "Borusan Contemporary",
+     "mekan_anahtar": "borusan-contemporary"
+    },
+    {
+     "ad": "Beykoz Kundura'da Zarif Bir Brunch Deneyimi",
+     "saat": "11:00",
+     "mekan": "Beykoz Kundura",
+     "mekan_anahtar": "beykoz-kundura"
+    },
+    {
+     "ad": "Dj Tan Yılmaz",
+     "saat": "21:00",
+     "mekan": "Hayal Kahvesi Emaar",
+     "mekan_anahtar": "hayal-kahvesi-emaar"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 3,
+      "cizgi": 0,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 1,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 2,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 4,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 5,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 6,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 7,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 8,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 3,
+      "x": 337,
+      "y": 595,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 354,
+      "y": 630,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 388,
+      "y": 630,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 407,
+      "y": 568,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 407,
+      "y": 533,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 651,
+      "y": 910,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 646,
+      "y": 956,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 585,
+      "y": 313,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 415,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 486,
+   "etkinlik": 8,
+   "mekan": 5,
+   "cekirdekte": 7,
+   "ad_punto": 30,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.57,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 330,
+   "etkinlik": 6,
+   "mekan": 4,
+   "cekirdekte": 0,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beşiktaş",
+    "Sarıyer",
+    "Şişli"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.57,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 338,
+   "etkinlik": 8,
+   "mekan": 7,
+   "cekirdekte": 7,
+   "ad_punto": 28,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar"
+   ],
+   "taraf": "sol",
+   "pencere_km": 9.0,
+   "uzak": true,
+   "panorama": 1,
+   "kapsama": 0.93,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 298,
+   "etkinlik": 6,
+   "mekan": 4,
+   "cekirdekte": 3,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar",
+    "Ataşehir"
+   ],
+   "taraf": "sag",
+   "pencere_km": 9.0,
+   "uzak": true,
+   "panorama": 2,
+   "kapsama": 0.93,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 226,
+   "etkinlik": 8,
+   "ilce": 5,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 329
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 485,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 411
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 300
+  },
+  {
+   "dosya": "story-04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 314
+  },
+  {
+   "dosya": "story-05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 285
+  },
+  {
+   "dosya": "story-06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 227
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 485,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 4382,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Bakacak Yer Yok",
+   "Hazine Masal \"Yadigâr\"",
+   "Küçük Prens - İstanbul DOB",
+   "Kimsenin Şiddeti",
+   "Atta Festival: Fikirler Kanatlanıyor"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "neo-soul-guitar.mp3"
+ }
+}
