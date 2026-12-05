@@ -1,0 +1,394 @@
+{
+ "tarih": "2026-12-08",
+ "gun": "Salı 8 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 300,
+   "sol": 5,
+   "sag": 2,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Babylon Picks: Martin Luke Brown öncesi: light motiv",
+     "saat": "21:00",
+     "mekan": "Babylon",
+     "mekan_anahtar": "babylon"
+    },
+    {
+     "ad": "MİSAFİR",
+     "saat": "20:00",
+     "mekan": "Mecidiyeköy Stüdyo Sahne (80)",
+     "mekan_anahtar": "mecidiyekoy-studyo-sahne-80"
+    },
+    {
+     "ad": "Arter Çağdaş Sanat Semineri: Video Sanatının Boyutları - 6. Modül",
+     "saat": "19:30",
+     "mekan": "Arter",
+     "mekan_anahtar": "arter"
+    },
+    {
+     "ad": "Pinokyo.exe - İstanbul DOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "ŞEREFE!",
+     "saat": "18:00",
+     "mekan": "Mecidiyeköy Stüdyo Sahne (80)",
+     "mekan_anahtar": "mecidiyekoy-studyo-sahne-80"
+    },
+    {
+     "ad": "Philharmonix",
+     "saat": "20:00",
+     "mekan": "CRR Konser Salonu",
+     "mekan_anahtar": "crr-konser-salonu"
+    },
+    {
+     "ad": "Chef Sebastien Roux ile Fransız Lezzetleri Tadım Menüsü",
+     "saat": "18:00",
+     "mekan": "Grand Hyatt İstanbul",
+     "mekan_anahtar": "grand-hyatt-istanbul"
+    },
+    {
+     "ad": "Sanatçısı Belirsiz* İvi Buradaydı",
+     "saat": "20:30",
+     "mekan": "ENKA Oditoryumu",
+     "mekan_anahtar": "enka-oditoryumu"
+    },
+    {
+     "ad": "Geçmişten Günümüze 90'lar 2000'ler Türkçe Pop - DJ Serkan Öz",
+     "saat": "21:00",
+     "mekan": "Hayal Kahvesi Emaar",
+     "mekan_anahtar": "hayal-kahvesi-emaar"
+    },
+    {
+     "ad": "Büyük Final Gen-M Doğrulama Süreci",
+     "saat": "14:00",
+     "mekan": "Ora Arena",
+     "mekan_anahtar": "ora-arena"
+    },
+    {
+     "ad": "Aşk Listesi",
+     "saat": "20:30",
+     "mekan": "Duru Tiyatro - Watergarden Performans Merkezi",
+     "mekan_anahtar": "duru-tiyatro-watergarden-performans-merkezi"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 3,
+      "cizgi": 0,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 1,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 2,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 4,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 5,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 6,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 3,
+      "x": 353,
+      "y": 521,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 366,
+      "y": 385,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 396,
+      "y": 580,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 425,
+      "y": 496,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 416,
+      "y": 553,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 422,
+      "y": 461,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 401,
+      "y": 521,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 8,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 9,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 494,
+   "etkinlik": 6,
+   "mekan": 5,
+   "cekirdekte": 2,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli",
+    "Bayrampaşa"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.7,
+   "numara": [
+    1,
+    6
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 388,
+   "etkinlik": 4,
+   "mekan": 4,
+   "cekirdekte": 1,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Sarıyer"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.7,
+   "numara": [
+    7,
+    10
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 247,
+   "etkinlik": 2,
+   "mekan": 2,
+   "cekirdekte": 2,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Ataşehir",
+    "Üsküdar"
+   ],
+   "taraf": "sol",
+   "pencere_km": 10.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 147,
+   "etkinlik": 5,
+   "ilce": 3,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "seyrek slayt: anadolu 2 kayıt (eşik 6); az adaylı gün tasarımı gerekiyor"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 290
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 429,
+   "sure_sn": 7.4
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 420
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 339
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 243
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 162
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 429,
+  "sure_sn": 7.4
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3327,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Babylon Picks: Martin Luke Brown öncesi: light motiv",
+   "Pinokyo.exe - İstanbul DOB",
+   "Philharmonix",
+   "Arter Çağdaş Sanat Semineri: Video Sanatının Boyutları - 6. Modül",
+   "Chef Sebastien Roux ile Fransız Lezzetleri Tadım Menüsü"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "lofi-schmoop.mp3"
+ }
+}
