@@ -1,0 +1,437 @@
+{
+ "tarih": "2026-12-09",
+ "gun": "Çarşamba 9 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 335,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Dilhan Şeşen",
+     "saat": "21:00",
+     "mekan": "Babylon",
+     "mekan_anahtar": "babylon"
+    },
+    {
+     "ad": "Bora Duran",
+     "saat": "20:00",
+     "mekan": "İBB Yenibosna Dr  Enver Ören Kültür Merkezi",
+     "mekan_anahtar": "ibb-yenibosna-dr-enver-oren-kultur-merkezi"
+    },
+    {
+     "ad": "Chef Sebastien Roux ile Fransız Lezzetleri Tadım Menüsü",
+     "saat": "18:00",
+     "mekan": "Grand Hyatt İstanbul",
+     "mekan_anahtar": "grand-hyatt-istanbul"
+    },
+    {
+     "ad": "Direklerarası’ndan Kanto’ya: İstanbul’un Çokkültürlü Sahne Tarihi",
+     "saat": "19:00",
+     "mekan": "Sergi Salonu",
+     "mekan_anahtar": "sergi-salonu"
+    },
+    {
+     "ad": "G. PUCCINI Gala Konser - İstanbul DOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Paco Pena Flamenko Dans Topluluğu: Solera",
+     "saat": "20:30",
+     "mekan": "İş Sanat İş Kuleleri Salonu",
+     "mekan_anahtar": "is-sanat-is-kuleleri-salonu"
+    },
+    {
+     "ad": "Salih Bademci - Sesler",
+     "saat": "20:30",
+     "mekan": "Zorlu PSM - Turkcell Platinum Sahnesi",
+     "mekan_anahtar": "zorlu-psm-turkcell-platinum-sahnesi"
+    },
+    {
+     "ad": "ADK İstanbul Gençlik Orkestrası - Don Giovanni",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Berk Karan Stand Up",
+     "saat": "21:00",
+     "mekan": "Paribu Art - Ana Sahne",
+     "mekan_anahtar": "paribu-art-ana-sahne"
+    },
+    {
+     "ad": "Neşe Akay",
+     "saat": "20:00",
+     "mekan": "İBB Başakşehir Kültür Merkezi",
+     "mekan_anahtar": "ibb-basaksehir-kultur-merkezi"
+    },
+    {
+     "ad": "Onur Şan",
+     "saat": "21:00",
+     "mekan": "İBB Başakşehir Kültür Merkezi",
+     "mekan_anahtar": "ibb-basaksehir-kultur-merkezi"
+    },
+    {
+     "ad": "Alla Türkü",
+     "saat": "20:00",
+     "mekan": "Yetev Sanat Sahnesi",
+     "mekan_anahtar": "yetev-sanat-sahnesi"
+    },
+    {
+     "ad": "8 Kadın",
+     "saat": "20:00",
+     "mekan": "Caddebostan Kültür Merkezi Büyük Salon",
+     "mekan_anahtar": "caddebostan-kultur-merkezi-buyuk-salon"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 4,
+      "cizgi": 0,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 1,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 2,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 3,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 4,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 5,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 6,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 4,
+      "x": 338,
+      "y": 597,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 366,
+      "y": 385,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 406,
+      "y": 551,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 414,
+      "y": 517,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 415,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 699,
+      "y": 909,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 653,
+      "y": 934,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 585,
+      "y": 313,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 555,
+      "y": 189,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 524,
+   "etkinlik": 8,
+   "mekan": 8,
+   "cekirdekte": 8,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Şişli",
+    "Beyoğlu"
+   ],
+   "taraf": "sol",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.64,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 427,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 0,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Beyoğlu",
+    "Beşiktaş"
+   ],
+   "taraf": "sag",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.64,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 355,
+   "etkinlik": 7,
+   "mekan": 7,
+   "cekirdekte": 5,
+   "ad_punto": 32,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar",
+    "Ataşehir"
+   ],
+   "taraf": "sol",
+   "pencere_km": 15.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 207,
+   "etkinlik": 8,
+   "ilce": 4,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "02-avrupa-harita-1: içerik alana sığmadı"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 322
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 453,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 446
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 375
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 333
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 215
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 453,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3287,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "ADK İstanbul Gençlik Orkestrası - Don Giovanni",
+   "G. PUCCINI Gala Konser - İstanbul DOB",
+   "Dilhan Şeşen",
+   "Paco Pena Flamenko Dans Topluluğu: Solera",
+   "Salih Bademci - Sesler"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "lofi-schmoop.mp3"
+ }
+}
