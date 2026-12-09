@@ -1,0 +1,475 @@
+{
+ "tarih": "2026-12-12",
+ "gun": "Cumartesi 12 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 355,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Fake Majesty",
+     "saat": "21:00",
+     "mekan": "Zorlu PSM - Turkcell Platinum Sahnesi",
+     "mekan_anahtar": "zorlu-psm-turkcell-platinum-sahnesi"
+    },
+    {
+     "ad": "Sevgili Yelena Sergeyevna",
+     "saat": "18:00",
+     "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
+     "mekan_anahtar": "uskudar-kerem-yilmazer-sahnesi"
+    },
+    {
+     "ad": "Edusa - İstanbul DOB",
+     "saat": "18:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "LYSISTRATA - İSTANBUL DT",
+     "saat": "20:00",
+     "mekan": "AKM Tiyatro Salonu",
+     "mekan_anahtar": "akm-tiyatro-salonu"
+    },
+    {
+     "ad": "Türk Telekom Prime Kahve Konserleri İDSO Ensemble",
+     "saat": "14:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Chromas",
+     "saat": "20:30",
+     "mekan": "Zorlu PSM - Turkcell Platinum Sahnesi",
+     "mekan_anahtar": "zorlu-psm-turkcell-platinum-sahnesi"
+    },
+    {
+     "ad": "Vedat Özdemiroğlu ile - GÜLÜNÇALTI",
+     "saat": "19:00",
+     "mekan": "Corner Kadıköy",
+     "mekan_anahtar": "corner-kadikoy"
+    },
+    {
+     "ad": "Cenk Tunalı - Çok Doluyum Tek Kişilik Gösteri",
+     "saat": "20:30",
+     "mekan": "Kılçık Mekan",
+     "mekan_anahtar": "kilcik-mekan"
+    },
+    {
+     "ad": "Dekalog",
+     "saat": "18:00",
+     "mekan": "Kadıköy Sineması Salon 1",
+     "mekan_anahtar": "kadikoy-sinemasi-salon-1"
+    },
+    {
+     "ad": "2026 PUBG MOBILE DÜNYA ŞAMPİYONASI GÜN 2 - MOTİVE",
+     "saat": "12:00",
+     "mekan": "Turkcell Basketbol Gelişim Merkezi",
+     "mekan_anahtar": "turkcell-basketbol-gelisim-merkezi"
+    },
+    {
+     "ad": "Christmas Kokteyl Workshop - Jigger Istanbul",
+     "saat": "17:00",
+     "mekan": "Galata Times Boutique Hotel - Rooftop",
+     "mekan_anahtar": "galata-times-boutique-hotel-rooftop"
+    },
+    {
+     "ad": "Emrah Yıldız İle Canlı Müzik Gecesi",
+     "saat": "19:00",
+     "mekan": "Lider Club",
+     "mekan_anahtar": "lider-club"
+    },
+    {
+     "ad": "Kubilay QB Tunçer - Sihirli Bir Gösteri",
+     "saat": "13:00",
+     "mekan": "Beylikdüzü Atatürk Kültür ve Sanat Merkezi (BAKSM)",
+     "mekan_anahtar": "beylikduzu-ataturk-kultur-ve-sanat-merkezi-baksm"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 3,
+      "cizgi": 0,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 1,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 2,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 4,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 5,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 6,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 3,
+      "x": 402,
+      "y": 517,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 403,
+      "y": 578,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 418,
+      "y": 547,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 415,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 562,
+      "y": 307,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 667,
+      "y": 907,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 651,
+      "y": 938,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 617,
+      "y": 927,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 596,
+      "y": 316,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 513,
+   "etkinlik": 7,
+   "mekan": 6,
+   "cekirdekte": 4,
+   "ad_punto": 34,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.64,
+   "numara": [
+    1,
+    7
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 416,
+   "etkinlik": 7,
+   "mekan": 5,
+   "cekirdekte": 2,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beşiktaş",
+    "Şişli",
+    "Sarıyer"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.64,
+   "numara": [
+    8,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 366,
+   "etkinlik": 8,
+   "mekan": 8,
+   "cekirdekte": 5,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Kadıköy"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.57,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 529,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 1,
+   "ad_punto": 36,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Ataşehir",
+    "Üsküdar"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.57,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 363,
+   "etkinlik": 14,
+   "ilce": 9,
+   "satir": 109,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "04-anadolu-harita-1: içerik alana sığmadı"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 338
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 484,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 434
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 366
+  },
+  {
+   "dosya": "story-04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 338
+  },
+  {
+   "dosya": "story-05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 447
+  },
+  {
+   "dosya": "story-06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 337
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 484,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3610,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Edusa - İstanbul DOB",
+   "Türk Telekom Prime Kahve Konserleri İDSO Ensemble",
+   "Chromas",
+   "LYSISTRATA - İSTANBUL DT",
+   "Cenk Tunalı - Çok Doluyum Tek Kişilik Gösteri"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "strolling-stripes.mp3"
+ }
+}
