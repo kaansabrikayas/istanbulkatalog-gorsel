@@ -1,0 +1,437 @@
+{
+ "tarih": "2026-12-15",
+ "gun": "Salı 15 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 350,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Opera Studio - Kış Yolculuğu - İstanbul DOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Pub Quiz İstanbul : Questions in English & Turkish",
+     "saat": "20:00",
+     "mekan": "Sanat Teras Nevizade",
+     "mekan_anahtar": "sanat-teras-nevizade"
+    },
+    {
+     "ad": "Emrah Kolukısa ile 50 Yıl Önce: Müzik",
+     "saat": "18:30",
+     "mekan": "BlackBox (RHM)",
+     "mekan_anahtar": "blackbox-rhm"
+    },
+    {
+     "ad": "Bişi Dicem - Cem Eroğlu",
+     "saat": "20:00",
+     "mekan": "Celtic Irish Pub Istanbul",
+     "mekan_anahtar": "celtic-irish-pub-istanbul"
+    },
+    {
+     "ad": "Hrisantosu'u Kim Öldürdü?",
+     "saat": "20:30",
+     "mekan": "Muammer Karaca Tiyatrosu",
+     "mekan_anahtar": "muammer-karaca-tiyatrosu"
+    },
+    {
+     "ad": "Baba",
+     "saat": "20:30",
+     "mekan": "Zorlu PSM - Turkcell Platinum Sahnesi",
+     "mekan_anahtar": "zorlu-psm-turkcell-platinum-sahnesi"
+    },
+    {
+     "ad": "CRR Senfoni Orkestrası &Shiyeon Sung & Jacopo Taddei",
+     "saat": "20:00",
+     "mekan": "CRR Konser Salonu",
+     "mekan_anahtar": "crr-konser-salonu"
+    },
+    {
+     "ad": "Şeb-i Arûs Özel Semâ Mukâbelesi",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Bir Çınarın İzinden “Yücel Paşmakçı’ya Vefa Konseri”",
+     "saat": "20:00",
+     "mekan": "AKM Tiyatro Salonu",
+     "mekan_anahtar": "akm-tiyatro-salonu"
+    },
+    {
+     "ad": "Alper Kul - Çok Tatlı Bi Hikaye",
+     "saat": "20:30",
+     "mekan": "DasDas",
+     "mekan_anahtar": "dasdas"
+    },
+    {
+     "ad": "Geçmişten Günümüze 90'lar 2000'ler Türkçe Pop - DJ Kuzey Bulut",
+     "saat": "21:00",
+     "mekan": "Hayal Kahvesi Emaar",
+     "mekan_anahtar": "hayal-kahvesi-emaar"
+    },
+    {
+     "ad": "Hepsi Oğlumdu (All My Sons)",
+     "saat": "20:30",
+     "mekan": "ENKA Oditoryumu",
+     "mekan_anahtar": "enka-oditoryumu"
+    },
+    {
+     "ad": "Penceredeki Atlar",
+     "saat": "20:30",
+     "mekan": "Tiyatro Keyfi Lab - Savaş Başar Sahnesi",
+     "mekan_anahtar": "tiyatro-keyfi-lab-savas-basar-sahnesi"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 4,
+      "cizgi": 0,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 1,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 2,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 4,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 5,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 6,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 7,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 8,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 4,
+      "x": 323,
+      "y": 630,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 326,
+      "y": 575,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 345,
+      "y": 604,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 360,
+      "y": 564,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 407,
+      "y": 517,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 585,
+      "y": 313,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 422,
+      "y": 463,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 407,
+      "y": 586,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 407,
+      "y": 551,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 539,
+   "etkinlik": 8,
+   "mekan": 8,
+   "cekirdekte": 8,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli"
+   ],
+   "taraf": "sol",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.79,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 440,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 1,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli",
+    "Sarıyer"
+   ],
+   "taraf": "sag",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.79,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 218,
+   "etkinlik": 2,
+   "mekan": 2,
+   "cekirdekte": 2,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Ataşehir",
+    "Üsküdar"
+   ],
+   "taraf": "sol",
+   "pencere_km": 18.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 215,
+   "etkinlik": 8,
+   "ilce": 6,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "seyrek slayt: anadolu 2 kayıt (eşik 6); az adaylı gün tasarımı gerekiyor",
+  "02-avrupa-harita-1: içerik alana sığmadı"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 334
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 474,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 454
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 381
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 217
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 218
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 474,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3801,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Opera Studio - Kış Yolculuğu - İstanbul DOB",
+   "Şeb-i Arûs Özel Semâ Mukâbelesi",
+   "Bir Çınarın İzinden “Yücel Paşmakçı’ya Vefa Konseri”",
+   "Bişi Dicem - Cem Eroğlu",
+   "Emrah Kolukısa ile 50 Yıl Önce: Müzik"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "lofi-schmoop.mp3"
+ }
+}
