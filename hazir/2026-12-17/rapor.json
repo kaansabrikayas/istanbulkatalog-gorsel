@@ -1,0 +1,434 @@
+{
+ "tarih": "2026-12-17",
+ "gun": "Perşembe 17 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 351,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "CRR Türk Müziği Topluluğu Şeb-İ Arûs",
+     "saat": "20:00",
+     "mekan": "CRR Konser Salonu",
+     "mekan_anahtar": "crr-konser-salonu"
+    },
+    {
+     "ad": "Maviydi Bisikletim",
+     "saat": "20:00",
+     "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
+     "mekan_anahtar": "uskudar-kerem-yilmazer-sahnesi"
+    },
+    {
+     "ad": "RUMUZ GONCAGÜL",
+     "saat": "20:00",
+     "mekan": "AKM Tiyatro Salonu",
+     "mekan_anahtar": "akm-tiyatro-salonu"
+    },
+    {
+     "ad": "Ağaçkakan",
+     "saat": "21:00",
+     "mekan": "Blind İstanbul",
+     "mekan_anahtar": "blind-istanbul"
+    },
+    {
+     "ad": "Faust İDOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Başar Keklik",
+     "saat": "21:45",
+     "mekan": "IF Performance Hall Beşiktaş",
+     "mekan_anahtar": "if-performance-hall-besiktas"
+    },
+    {
+     "ad": "Lotus Flower (Radiohead Tribute)",
+     "saat": "21:00",
+     "mekan": "The Wall Saloon & Performance",
+     "mekan_anahtar": "the-wall-saloon-performance"
+    },
+    {
+     "ad": "Böyleyken Böyle - Akustik",
+     "saat": "21:45",
+     "mekan": "Muaf Kadıköy",
+     "mekan_anahtar": "muaf-kadikoy"
+    },
+    {
+     "ad": "Kukla Kabare - Canlı Show",
+     "saat": "21:00",
+     "mekan": "Paribu Art - Ana Sahne",
+     "mekan_anahtar": "paribu-art-ana-sahne"
+    },
+    {
+     "ad": "Eczacıbaşı Peron İstanbul – Savino Del Bene Scandicci",
+     "saat": "20:00",
+     "mekan": "Eczacıbaşı Spor Kulübü HDI Sigorta Spor Salonu",
+     "mekan_anahtar": "eczacibasi-spor-kulubu-hdi-sigorta-spor-salonu"
+    },
+    {
+     "ad": "İlker Gümüşoluk - Stand Up",
+     "saat": "20:30",
+     "mekan": "Sahne Dragos",
+     "mekan_anahtar": "sahne-dragos"
+    },
+    {
+     "ad": "Sefa Doğanay - Tek mi Sandınız?",
+     "saat": "20:30",
+     "mekan": "Beylikdüzü Atatürk Kültür ve Sanat Merkezi (BAKSM)",
+     "mekan_anahtar": "beylikduzu-ataturk-kultur-ve-sanat-merkezi-baksm"
+    },
+    {
+     "ad": "Ahmet Aslan - Solo Konser",
+     "saat": "20:30",
+     "mekan": "Türkan Saylan Kültür Merkezi",
+     "mekan_anahtar": "turkan-saylan-kultur-merkezi"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 4,
+      "cizgi": 0,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 1,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 2,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 4,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 5,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 6,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 4,
+      "x": 326,
+      "y": 608,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 404,
+      "y": 561,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 412,
+      "y": 527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 412,
+      "y": 489,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 425,
+      "y": 456,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 699,
+      "y": 909,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 648,
+      "y": 916,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 613,
+      "y": 923,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 520,
+      "y": 497,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 541,
+   "etkinlik": 8,
+   "mekan": 8,
+   "cekirdekte": 5,
+   "ad_punto": 28,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Beyoğlu"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.86,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 431,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 3,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Beşiktaş"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.86,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 358,
+   "etkinlik": 7,
+   "mekan": 7,
+   "cekirdekte": 3,
+   "ad_punto": 32,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Ataşehir",
+    "Üsküdar"
+   ],
+   "taraf": "sol",
+   "pencere_km": 15.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 267,
+   "etkinlik": 9,
+   "ilce": 8,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 335
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 471,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 458
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 380
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 333
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 264
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 471,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3996,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Faust İDOB",
+   "CRR Türk Müziği Topluluğu Şeb-İ Arûs",
+   "Maviydi Bisikletim",
+   "Ağaçkakan",
+   "RUMUZ GONCAGÜL"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "lofi-schmoop.mp3"
+ }
+}
