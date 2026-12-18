@@ -1,0 +1,434 @@
+{
+ "tarih": "2026-12-21",
+ "gun": "Pazartesi 21 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 347,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Nezihe Meriç Hikaye Dinletisi ‘Yaşamak Denince…’",
+     "saat": "20:30",
+     "mekan": "İş Sanat İş Kuleleri Salonu",
+     "mekan_anahtar": "is-sanat-is-kuleleri-salonu"
+    },
+    {
+     "ad": "TuzBiber 6'lı",
+     "saat": "20:00",
+     "mekan": "JJ Pub Kanyon",
+     "mekan_anahtar": "jj-pub-kanyon"
+    },
+    {
+     "ad": "Deliriyum - İstanbul DOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Tut Elimden Rovni",
+     "saat": "20:00",
+     "mekan": "Muammer Karaca Tiyatrosu",
+     "mekan_anahtar": "muammer-karaca-tiyatrosu"
+    },
+    {
+     "ad": "Haydaa Mehmet Mayda",
+     "saat": "20:30",
+     "mekan": "Efsahne Beyoğlu",
+     "mekan_anahtar": "efsahne-beyoglu"
+    },
+    {
+     "ad": "Paris! The Show",
+     "saat": "19:30",
+     "mekan": "Zorlu PSM - Turkcell Platinum Sahnesi",
+     "mekan_anahtar": "zorlu-psm-turkcell-platinum-sahnesi"
+    },
+    {
+     "ad": "Kadıköy Stand Up Gecesi Pazartesi Açık Mikrofon",
+     "saat": "20:30",
+     "mekan": "Infiniti Comedy Club",
+     "mekan_anahtar": "infiniti-comedy-club"
+    },
+    {
+     "ad": "Hikmeti Tabiyeci - Hisli Tanık - Tek Kişilik Gösteri",
+     "saat": "20:00",
+     "mekan": "Motto Sahne Kadıköy",
+     "mekan_anahtar": "motto-sahne-kadikoy"
+    },
+    {
+     "ad": "Cantada Duo",
+     "saat": "21:00",
+     "mekan": "Paribu Art - Ana Sahne",
+     "mekan_anahtar": "paribu-art-ana-sahne"
+    },
+    {
+     "ad": "Nurettin Rençber Konseri",
+     "saat": "20:30",
+     "mekan": "Mall of İstanbul MOİ Sahne",
+     "mekan_anahtar": "mall-of-istanbul-moi-sahne"
+    },
+    {
+     "ad": "Her Şey Biraz Yalan",
+     "saat": "20:30",
+     "mekan": "Caddebostan Kültür Merkezi Büyük Salon",
+     "mekan_anahtar": "caddebostan-kultur-merkezi-buyuk-salon"
+    },
+    {
+     "ad": "Baba - Haluk Bilginer",
+     "saat": "20:30",
+     "mekan": "Leyla Gencer Opera ve Sanat Merkezi",
+     "mekan_anahtar": "leyla-gencer-opera-ve-sanat-merkezi"
+    },
+    {
+     "ad": "Ruh Öküzüm",
+     "saat": "20:00",
+     "mekan": "Avcılar Barış Manço Kültür Merkezi",
+     "mekan_anahtar": "avcilar-baris-manco-kultur-merkezi"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 4,
+      "cizgi": 0,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 1,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 2,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 4,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 5,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 6,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 4,
+      "x": 338,
+      "y": 597,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 367,
+      "y": 573,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 407,
+      "y": 548,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 544,
+      "y": 229,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 555,
+      "y": 189,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 699,
+      "y": 909,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 653,
+      "y": 927,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 635,
+      "y": 957,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 584,
+      "y": 313,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 489,
+   "etkinlik": 3,
+   "mekan": 3,
+   "cekirdekte": 0,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.56,
+   "numara": [
+    1,
+    3
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 435,
+   "etkinlik": 6,
+   "mekan": 5,
+   "cekirdekte": 5,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beşiktaş",
+    "Şişli",
+    "Sarıyer"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.56,
+   "numara": [
+    4,
+    9
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 290,
+   "etkinlik": 5,
+   "mekan": 5,
+   "cekirdekte": 3,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy"
+   ],
+   "taraf": "sol",
+   "pencere_km": 12.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 130,
+   "etkinlik": 4,
+   "ilce": 3,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "seyrek slayt: anadolu 5 kayıt (eşik 6); az adaylı gün tasarımı gerekiyor"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 331
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 480,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 418
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 386
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 281
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 152
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 480,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3562,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Deliriyum - İstanbul DOB",
+   "Paris! The Show",
+   "Cantada Duo",
+   "Haydaa Mehmet Mayda",
+   "Tut Elimden Rovni"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "neo-soul-guitar.mp3"
+ }
+}
