@@ -1,0 +1,473 @@
+{
+ "tarih": "2026-12-23",
+ "gun": "Çarşamba 23 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 349,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "You May Kiss The Bride – 15. Yıl Özel Konseri",
+     "saat": "21:00",
+     "mekan": "IF Performance Hall Beşiktaş",
+     "mekan_anahtar": "if-performance-hall-besiktas"
+    },
+    {
+     "ad": "CALLBACK",
+     "saat": "18:00",
+     "mekan": "Mecidiyeköy Stüdyo Sahne (80)",
+     "mekan_anahtar": "mecidiyekoy-studyo-sahne-80"
+    },
+    {
+     "ad": "Faust İDOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Açık Mikrofon Extra",
+     "saat": "20:30",
+     "mekan": "Efsahne Beyoğlu",
+     "mekan_anahtar": "efsahne-beyoglu"
+    },
+    {
+     "ad": "Christmas Special with Bora Çeliker & Friends",
+     "saat": "21:30",
+     "mekan": "Asa Khai Jazz Club",
+     "mekan_anahtar": "asa-khai-jazz-club"
+    },
+    {
+     "ad": "Candela Concert",
+     "saat": "20:00",
+     "mekan": "Conrad Istanbul Bosphorus",
+     "mekan_anahtar": "conrad-istanbul-bosphorus"
+    },
+    {
+     "ad": "Kadıköy Stand Up Gecesi Çarşamba 20:30",
+     "saat": "20:30",
+     "mekan": "Infiniti Comedy Club",
+     "mekan_anahtar": "infiniti-comedy-club"
+    },
+    {
+     "ad": "Seda Yüz Stand Up",
+     "saat": "20:30",
+     "mekan": "Moda Sahnesi",
+     "mekan_anahtar": "moda-sahnesi"
+    },
+    {
+     "ad": "Cihangir Aslan",
+     "saat": "21:30",
+     "mekan": "Komünite",
+     "mekan_anahtar": "komunite"
+    },
+    {
+     "ad": "Şeb-i Arûs Mesnevi Sohbeti ve Mevlevi Mukabelesi",
+     "saat": "18:00",
+     "mekan": "Yenikapı Mevlevihanesi Ayin Oturma Düzeni",
+     "mekan_anahtar": "yenikapi-mevlevihanesi-ayin-oturma-duzeni"
+    },
+    {
+     "ad": "3 Kız Kardeş",
+     "saat": "20:00",
+     "mekan": "Bakırköy Oda Tiyatrosu",
+     "mekan_anahtar": "bakirkoy-oda-tiyatrosu"
+    },
+    {
+     "ad": "Anadolu Ateşi",
+     "saat": "20:30",
+     "mekan": "Bostancı Gösteri Merkezi",
+     "mekan_anahtar": "bostanci-gosteri-merkezi"
+    },
+    {
+     "ad": "Geçmişten Günümüze 90'lar 2000'ler Türkçe Pop - DJ Bora Kaya",
+     "saat": "21:00",
+     "mekan": "Hayal Kahvesi Emaar",
+     "mekan_anahtar": "hayal-kahvesi-emaar"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 5,
+      "cizgi": 0,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 1,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 2,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 4,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 5,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 6,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 5,
+      "x": 353,
+      "y": 645,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 367,
+      "y": 573,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 404,
+      "y": 561,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 412,
+      "y": 527,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 519,
+      "y": 499,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 698,
+      "y": 899,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 664,
+      "y": 939,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 630,
+      "y": 951,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 537,
+      "y": 470,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 506,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 5,
+   "ad_punto": 36,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.83,
+   "numara": [
+    1,
+    6
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 407,
+   "etkinlik": 6,
+   "mekan": 5,
+   "cekirdekte": 2,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Beşiktaş",
+    "Şişli"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.83,
+   "numara": [
+    7,
+    12
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 264,
+   "etkinlik": 4,
+   "mekan": 4,
+   "cekirdekte": 4,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy"
+   ],
+   "taraf": "sol",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.56,
+   "numara": [
+    1,
+    4
+   ]
+  },
+  {
+   "dosya": "05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 474,
+   "etkinlik": 5,
+   "mekan": 5,
+   "cekirdekte": 1,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar",
+    "Ataşehir"
+   ],
+   "taraf": "sag",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.56,
+   "numara": [
+    5,
+    9
+   ]
+  },
+  {
+   "dosya": "06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 224,
+   "etkinlik": 8,
+   "ilce": 5,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 330
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 462,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 432
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 361
+  },
+  {
+   "dosya": "story-04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 254
+  },
+  {
+   "dosya": "story-05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 405
+  },
+  {
+   "dosya": "story-06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 231
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 462,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 4061,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Faust İDOB",
+   "Seda Yüz Stand Up",
+   "Açık Mikrofon Extra",
+   "You May Kiss The Bride – 15. Yıl Özel Konseri",
+   "Candela Concert"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "lofi-schmoop.mp3"
+ }
+}
