@@ -1,0 +1,476 @@
+{
+ "tarih": "2026-12-26",
+ "gun": "Cumartesi 26 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 356,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Radyo Eksen Yılbaşı Partisi",
+     "saat": "21:00",
+     "mekan": "Babylon",
+     "mekan_anahtar": "babylon"
+    },
+    {
+     "ad": "Faust İDOB",
+     "saat": "15:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "ses(sizlik) ses(siz)lik",
+     "saat": "20:30",
+     "mekan": "Arter - Karbon",
+     "mekan_anahtar": "arter-karbon"
+    },
+    {
+     "ad": "90lar Dans Gecesi - Aralık Etkinlikleri",
+     "saat": "22:00",
+     "mekan": "Sanat Performance",
+     "mekan_anahtar": "sanat-performance"
+    },
+    {
+     "ad": "Anadolu'ya Yolculuk",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "BENCE KATİL ÖLDÜRDÜ",
+     "saat": "20:00",
+     "mekan": "AKM Tiyatro Salonu",
+     "mekan_anahtar": "akm-tiyatro-salonu"
+    },
+    {
+     "ad": "Stand Up Bekarlar Gecesi",
+     "saat": "22:45",
+     "mekan": "Corner Kadıköy",
+     "mekan_anahtar": "corner-kadikoy"
+    },
+    {
+     "ad": "Birsen Tezer",
+     "saat": "21:30",
+     "mekan": "Kadıköy Sahne",
+     "mekan_anahtar": "kadikoy-sahne"
+    },
+    {
+     "ad": "Kadıköy Stand Up Gecesi Cumartesi 21:45",
+     "saat": "19:00",
+     "mekan": "Infiniti Comedy Club",
+     "mekan_anahtar": "infiniti-comedy-club"
+    },
+    {
+     "ad": "Çocuk Çikolata Atölyesi - Aralık",
+     "saat": "11:00",
+     "mekan": "Veliefendi Kahve Dünyası",
+     "mekan_anahtar": "veliefendi-kahve-dunyasi"
+    },
+    {
+     "ad": "İstanbul Flight Center",
+     "saat": "23:00",
+     "mekan": "İstanbul Flight Center",
+     "mekan_anahtar": "istanbul-flight-center"
+    },
+    {
+     "ad": "Yılbaşı Partisi",
+     "saat": "15:00",
+     "mekan": "Akasya Kültür Sanat",
+     "mekan_anahtar": "akasya-kultur-sanat"
+    },
+    {
+     "ad": "90lar Kafası: Nihat Sırdar",
+     "saat": "21:00",
+     "mekan": "JJ Arena Ataşehir",
+     "mekan_anahtar": "jj-arena-atasehir"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 4,
+      "cizgi": 0,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 1,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 2,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 3,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 4,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 5,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 6,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 4,
+      "x": 346,
+      "y": 567,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 353,
+      "y": 522,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 366,
+      "y": 385,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 404,
+      "y": 576,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 398,
+      "y": 519,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 648,
+      "y": 914,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 641,
+      "y": 950,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 615,
+      "y": 927,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 421,
+      "y": 546,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 526,
+   "etkinlik": 7,
+   "mekan": 6,
+   "cekirdekte": 6,
+   "ad_punto": 32,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli",
+    "Sarıyer"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.79,
+   "numara": [
+    1,
+    7
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 450,
+   "etkinlik": 7,
+   "mekan": 5,
+   "cekirdekte": 5,
+   "ad_punto": 36,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Beşiktaş",
+    "Şişli"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.79,
+   "numara": [
+    8,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 369,
+   "etkinlik": 8,
+   "mekan": 7,
+   "cekirdekte": 5,
+   "ad_punto": 28,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar"
+   ],
+   "taraf": "sol",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.71,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 544,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 2,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar",
+    "Ataşehir"
+   ],
+   "taraf": "sag",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.71,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 370,
+   "etkinlik": 14,
+   "ilce": 9,
+   "satir": 125,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 338
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 504,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 447
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 392
+  },
+  {
+   "dosya": "story-04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 338
+  },
+  {
+   "dosya": "story-05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 457
+  },
+  {
+   "dosya": "story-06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 346
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 504,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3792,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Anadolu'ya Yolculuk",
+   "Faust İDOB",
+   "Radyo Eksen Yılbaşı Partisi",
+   "ses(sizlik) ses(siz)lik",
+   "BENCE KATİL ÖLDÜRDÜ"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "strolling-stripes.mp3"
+ }
+}
