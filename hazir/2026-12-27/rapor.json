@@ -1,0 +1,479 @@
+{
+ "tarih": "2026-12-27",
+ "gun": "Pazar 27 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 359,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Yeni Yıl Kasabası: Büyük Ev Ablukada - Aksak",
+     "saat": "14:00",
+     "mekan": "KüçükÇiftlik Park",
+     "mekan_anahtar": "kucukciftlik-park"
+    },
+    {
+     "ad": "Ketçaplı Spagetti",
+     "saat": "13:00",
+     "mekan": "Kağıthane Sadabad Sahnesi",
+     "mekan_anahtar": "kagithane-sadabad-sahnesi"
+    },
+    {
+     "ad": "Küçük Prens - İstanbul DOB",
+     "saat": "13:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Bir Kış Masalının Renkleri | Film ve Seramik Boyama Atölyesi",
+     "saat": "15:00",
+     "mekan": "Fitaş Ara Sahne Büyük Salon",
+     "mekan_anahtar": "fitas-ara-sahne-buyuk-salon"
+    },
+    {
+     "ad": "Cumhurbaşkanlığı Senfoni Orkestrası DenizBank Konserleri Yeni Yıl Özel Konseri",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Ay Işığı Workshop",
+     "saat": "17:30",
+     "mekan": "Arche Art Studio & Coffee",
+     "mekan_anahtar": "arche-art-studio-coffee"
+    },
+    {
+     "ad": "İsmail Nuri - Stand Up (Yeni Gösteri)",
+     "saat": "19:00",
+     "mekan": "Corner Kadıköy",
+     "mekan_anahtar": "corner-kadikoy"
+    },
+    {
+     "ad": "Haftanın Elemanı",
+     "saat": "19:00",
+     "mekan": "İstanbulimpro Sahne",
+     "mekan_anahtar": "istanbulimpro-sahne"
+    },
+    {
+     "ad": "Kadıköy Falan Stand Up Gecesi",
+     "saat": "19:30",
+     "mekan": "Entropi Sahne",
+     "mekan_anahtar": "entropi-sahne"
+    },
+    {
+     "ad": "The Muppet Christmas Carol - Muppet Noel Şarkısı",
+     "saat": "14:00",
+     "mekan": "Beykoz Kundura",
+     "mekan_anahtar": "beykoz-kundura"
+    },
+    {
+     "ad": "Mehmet Erdem",
+     "saat": "19:00",
+     "mekan": "JJ Arena Ataşehir",
+     "mekan_anahtar": "jj-arena-atasehir"
+    },
+    {
+     "ad": "Yılbaşı Partisi",
+     "saat": "15:00",
+     "mekan": "Akasya Kültür Sanat",
+     "mekan_anahtar": "akasya-kultur-sanat"
+    },
+    {
+     "ad": "Çocuk Çikolata Atölyesi - Aralık",
+     "saat": "11:00",
+     "mekan": "Veliefendi Kahve Dünyası",
+     "mekan_anahtar": "veliefendi-kahve-dunyasi"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 4,
+      "cizgi": 0,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 1,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 2,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 3,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 4,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 5,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 6,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 4,
+      "x": 375,
+      "y": 561,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 417,
+      "y": 566,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 401,
+      "y": 534,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 414,
+      "y": 481,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 440,
+      "y": 505,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 655,
+      "y": 900,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 647,
+      "y": 934,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 613,
+      "y": 926,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 603,
+      "y": 654,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 556,
+   "etkinlik": 8,
+   "mekan": 7,
+   "cekirdekte": 4,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Şişli",
+    "Beyoğlu",
+    "Fatih"
+   ],
+   "taraf": "sol",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.79,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 442,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 3,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Beşiktaş",
+    "Sarıyer"
+   ],
+   "taraf": "sag",
+   "pencere_km": 3.5,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.79,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 366,
+   "etkinlik": 8,
+   "mekan": 6,
+   "cekirdekte": 6,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar"
+   ],
+   "taraf": "sol",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.57,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 551,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 1,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Ataşehir",
+    "Üsküdar"
+   ],
+   "taraf": "sag",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.57,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 388,
+   "etkinlik": 14,
+   "ilce": 8,
+   "satir": 124,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "02-avrupa-harita-1: içerik alana sığmadı",
+  "04-anadolu-harita-1: içerik alana sığmadı"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 340
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 487,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 468
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 384
+  },
+  {
+   "dosya": "story-04-anadolu-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 333
+  },
+  {
+   "dosya": "story-05-anadolu-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 460
+  },
+  {
+   "dosya": "story-06-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 348
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 487,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3835,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Cumhurbaşkanlığı Senfoni Orkestrası DenizBank Konserleri Yeni Yıl Özel Konseri",
+   "Küçük Prens - İstanbul DOB",
+   "Haftanın Elemanı",
+   "Ay Işığı Workshop",
+   "Bir Kış Masalının Renkleri | Film ve Seramik Boyama Atölyesi"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "neo-soul-guitar.mp3"
+ }
+}
