@@ -1,0 +1,436 @@
+{
+ "tarih": "2026-12-31",
+ "gun": "Perşembe 31 Aralık",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 354,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Apartman Diskosu / Yılbaşı Partisi",
+     "saat": "20:00",
+     "mekan": "JJ Pub Kanyon",
+     "mekan_anahtar": "jj-pub-kanyon"
+    },
+    {
+     "ad": "Sahneport - Yıllık Abonelik",
+     "saat": "23:59",
+     "mekan": "sahneport",
+     "mekan_anahtar": "sahneport"
+    },
+    {
+     "ad": "90lar Dans Gecesi - Yılbaşı Özel",
+     "saat": "22:00",
+     "mekan": "Sanat Performance",
+     "mekan_anahtar": "sanat-performance"
+    },
+    {
+     "ad": "Yılbaşı Özel Standup",
+     "saat": "19:00",
+     "mekan": "Efsahne Beyoğlu",
+     "mekan_anahtar": "efsahne-beyoglu"
+    },
+    {
+     "ad": "Bu Gece Boğazdayız - Aralık",
+     "saat": "20:15",
+     "mekan": "Tosun Paşa Gemisi",
+     "mekan_anahtar": "tosun-pasa-gemisi"
+    },
+    {
+     "ad": "Balık Tutma Deneyimi",
+     "saat": "23:59",
+     "mekan": "Citio Deneyim & Turlar İstanbul",
+     "mekan_anahtar": "citio-deneyim-turlar-istanbul"
+    },
+    {
+     "ad": "Ay Işığı Workshop",
+     "saat": "16:30",
+     "mekan": "Arche Art Studio & Coffee",
+     "mekan_anahtar": "arche-art-studio-coffee"
+    },
+    {
+     "ad": "90'lar 2000'ler Türkçe Pop Parti",
+     "saat": "22:00",
+     "mekan": "Dorock XL",
+     "mekan_anahtar": "dorock-xl"
+    },
+    {
+     "ad": "Yılbaşı Partisi",
+     "saat": "21:00",
+     "mekan": "The Wall Saloon & Performance",
+     "mekan_anahtar": "the-wall-saloon-performance"
+    },
+    {
+     "ad": "Park Of İstanbul Hayvanat Bahçesi",
+     "saat": "17:30",
+     "mekan": "Park of İstanbul Hayvanat Bahçesi",
+     "mekan_anahtar": "park-of-istanbul-hayvanat-bahcesi"
+    },
+    {
+     "ad": "XPZONE",
+     "saat": "10:00",
+     "mekan": "Emaar Square Mall",
+     "mekan_anahtar": "emaar-square-mall"
+    },
+    {
+     "ad": "Kerimcan Durmaz Yeni Yıl Terapisi",
+     "saat": "21:00",
+     "mekan": "Jolly Joker Vadistanbul",
+     "mekan_anahtar": "jolly-joker-vadistanbul"
+    },
+    {
+     "ad": "Büyük Final Gen-M Doğrulama Süreci",
+     "saat": "14:00",
+     "mekan": "Ora Arena",
+     "mekan_anahtar": "ora-arena"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 3,
+      "cizgi": 0,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 1,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 2,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 3,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 4,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 5,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 6,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 7,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 8,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 3,
+      "x": 340,
+      "y": 565,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 373,
+      "y": 575,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 443,
+      "y": 582,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 544,
+      "y": 229,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 589,
+      "y": 251,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 644,
+      "y": 226,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 618,
+      "y": 903,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 618,
+      "y": 939,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 603,
+      "y": 654,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 369,
+   "etkinlik": 7,
+   "mekan": 7,
+   "cekirdekte": 5,
+   "ad_punto": 30,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Sarıyer",
+    "Bayrampaşa"
+   ],
+   "taraf": "sol",
+   "pencere_km": 9.0,
+   "uzak": true,
+   "panorama": 1,
+   "kapsama": 0.93,
+   "numara": [
+    1,
+    7
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 288,
+   "etkinlik": 7,
+   "mekan": 5,
+   "cekirdekte": 7,
+   "ad_punto": 34,
+   "sigdi": true,
+   "ilceler": [
+    "Beşiktaş",
+    "Şişli",
+    "Kağıthane"
+   ],
+   "taraf": "sag",
+   "pencere_km": 9.0,
+   "uzak": true,
+   "panorama": 2,
+   "kapsama": 0.93,
+   "numara": [
+    8,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 337,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 1,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Üsküdar",
+    "Kadıköy",
+    "Ataşehir"
+   ],
+   "taraf": "sol",
+   "pencere_km": 22.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 197,
+   "etkinlik": 6,
+   "ilce": 5,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 336
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 490,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 342
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 278
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 314
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 208
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 490,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 4797,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "90'lar 2000'ler Türkçe Pop Parti",
+   "90lar Dans Gecesi - Yılbaşı Özel",
+   "Apartman Diskosu / Yılbaşı Partisi",
+   "Ay Işığı Workshop",
+   "Yılbaşı Özel Standup"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "lofi-schmoop.mp3"
+ }
+}
