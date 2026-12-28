@@ -70,12 +70,6 @@
      "mekan_anahtar": "the-wall-saloon-performance"
     },
     {
-     "ad": "Park Of İstanbul Hayvanat Bahçesi",
-     "saat": "17:30",
-     "mekan": "Park of İstanbul Hayvanat Bahçesi",
-     "mekan_anahtar": "park-of-istanbul-hayvanat-bahcesi"
-    },
-    {
      "ad": "XPZONE",
      "saat": "10:00",
      "mekan": "Emaar Square Mall",
@@ -92,6 +86,12 @@
      "saat": "14:00",
      "mekan": "Ora Arena",
      "mekan_anahtar": "ora-arena"
+    },
+    {
+     "ad": "Discman 90’lar & 2000’ler Türkçe Pop Gecesi Yılbaşı Özel",
+     "saat": "21:00",
+     "mekan": "Jolly Joker Kartal İstMarina",
+     "mekan_anahtar": "jolly-joker-kartal-istmarina"
     }
    ],
    "geometri": {
@@ -272,11 +272,11 @@
     1080,
     1350
    ],
-   "kb": 369,
-   "etkinlik": 7,
-   "mekan": 7,
-   "cekirdekte": 5,
-   "ad_punto": 30,
+   "kb": 357,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 4,
+   "ad_punto": 36,
    "sigdi": true,
    "ilceler": [
     "Beyoğlu",
@@ -287,10 +287,10 @@
    "pencere_km": 9.0,
    "uzak": true,
    "panorama": 1,
-   "kapsama": 0.93,
+   "kapsama": 0.92,
    "numara": [
     1,
-    7
+    6
    ]
   },
   {
@@ -314,10 +314,10 @@
    "pencere_km": 9.0,
    "uzak": true,
    "panorama": 2,
-   "kapsama": 0.93,
+   "kapsama": 0.92,
    "numara": [
-    8,
-    14
+    7,
+    13
    ]
   },
   {
@@ -347,9 +347,9 @@
     1080,
     1350
    ],
-   "kb": 197,
-   "etkinlik": 6,
-   "ilce": 5,
+   "kb": 168,
+   "etkinlik": 5,
+   "ilce": 4,
    "satir": 128,
    "sigdi": true
   }
@@ -370,7 +370,7 @@
     1080,
     1920
    ],
-   "kb": 490,
+   "kb": 488,
    "sure_sn": 7.9
   },
   {
@@ -379,7 +379,7 @@
     1080,
     1920
    ],
-   "kb": 342
+   "kb": 335
   },
   {
    "dosya": "story-03-avrupa-harita-2.jpg",
@@ -395,7 +395,7 @@
     1080,
     1920
    ],
-   "kb": 314
+   "kb": 315
   },
   {
    "dosya": "story-05-diger-ilceler.jpg",
@@ -403,7 +403,7 @@
     1080,
     1920
    ],
-   "kb": 208
+   "kb": 185
   }
  ],
  "story_video": {
@@ -412,7 +412,7 @@
    1080,
    1920
   ],
-  "kb": 490,
+  "kb": 488,
   "sure_sn": 7.9
  },
  "reel": {
@@ -421,14 +421,14 @@
    1080,
    1920
   ],
-  "kb": 4797,
+  "kb": 4496,
   "sure_sn": 13.7,
   "one_cikan": [
    "90'lar 2000'ler Türkçe Pop Parti",
    "90lar Dans Gecesi - Yılbaşı Özel",
    "Apartman Diskosu / Yılbaşı Partisi",
    "Ay Işığı Workshop",
-   "Yılbaşı Özel Standup"
+   "Sahneport - Yıllık Abonelik"
   ],
   "kapak": "reel-kapak.jpg",
   "muzik": "lofi-schmoop.mp3"
