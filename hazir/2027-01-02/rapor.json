@@ -1,0 +1,439 @@
+{
+ "tarih": "2027-01-02",
+ "gun": "Cumartesi 2 Ocak",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 335,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Yeni Yıl Konseri - İstanbul DOB",
+     "saat": "20:00",
+     "mekan": "AKM Türk Telekom Opera Salonu",
+     "mekan_anahtar": "akm-turk-telekom-opera-salonu"
+    },
+    {
+     "ad": "Gölge",
+     "saat": "20:00",
+     "mekan": "Üsküdar Kerem Yılmazer Sahnesi",
+     "mekan_anahtar": "uskudar-kerem-yilmazer-sahnesi"
+    },
+    {
+     "ad": "Jen Sessions",
+     "saat": "21:00",
+     "mekan": "Blind İstanbul",
+     "mekan_anahtar": "blind-istanbul"
+    },
+    {
+     "ad": "Pop Departmanı w/Themerveproject",
+     "saat": "23:59",
+     "mekan": "Blind İstanbul",
+     "mekan_anahtar": "blind-istanbul"
+    },
+    {
+     "ad": "Mozaik Mumluk Atölyesi",
+     "saat": "18:00",
+     "mekan": "Bağımsız Sanat Vakfı",
+     "mekan_anahtar": "bagimsiz-sanat-vakfi"
+    },
+    {
+     "ad": "Bir Ziyaret",
+     "saat": "20:00",
+     "mekan": "Ümraniye Sahnesi",
+     "mekan_anahtar": "umraniye-sahnesi"
+    },
+    {
+     "ad": "Kahvaltıya Kalsana",
+     "saat": "20:00",
+     "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "mekan_anahtar": "muze-gazhane-prof-dr-sevda-sener-sahnesi"
+    },
+    {
+     "ad": "İstila",
+     "saat": "20:00",
+     "mekan": "Müze Gazhane Meydan Sahne",
+     "mekan_anahtar": "muze-gazhane-meydan-sahne"
+    },
+    {
+     "ad": "90 lar 2000 ler Türkçe Pop Parti",
+     "saat": "22:00",
+     "mekan": "Dorock XL",
+     "mekan_anahtar": "dorock-xl"
+    },
+    {
+     "ad": "Geçmişten Günümüze 90'lar 2000'ler Türkçe Pop - DJ Ertu",
+     "saat": "21:00",
+     "mekan": "Hayal Kahvesi Emaar",
+     "mekan_anahtar": "hayal-kahvesi-emaar"
+    },
+    {
+     "ad": "Cem Adrian",
+     "saat": "21:00",
+     "mekan": "Jolly Joker Kartal İstMarina",
+     "mekan_anahtar": "jolly-joker-kartal-istmarina"
+    },
+    {
+     "ad": "Dedublüman",
+     "saat": "21:00",
+     "mekan": "JJ Arena Ataşehir",
+     "mekan_anahtar": "jj-arena-atasehir"
+    },
+    {
+     "ad": "Discman 90lar & 2000ler Türkçe Pop",
+     "saat": "22:00",
+     "mekan": "Moda Kayıkhane",
+     "mekan_anahtar": "moda-kayikhane"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 3,
+      "cizgi": 0,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 1,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 5,
+      "cizgi": 2,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 3,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 4,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 5,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 6,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 7,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 3,
+      "x": 309,
+      "y": 608,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 343,
+      "y": 608,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 5,
+      "x": 332,
+      "y": 749,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 407,
+      "y": 548,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 363,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 618,
+      "y": 920,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 467,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 397,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 433,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 523,
+   "etkinlik": 8,
+   "mekan": 6,
+   "cekirdekte": 7,
+   "ad_punto": 32,
+   "sigdi": true,
+   "ilceler": [
+    "Beyoğlu",
+    "Şişli",
+    "Sarıyer"
+   ],
+   "taraf": "sol",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 1,
+   "kapsama": 0.71,
+   "numara": [
+    1,
+    8
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 387,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 0,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Sarıyer",
+    "Beşiktaş"
+   ],
+   "taraf": "sag",
+   "pencere_km": 4.0,
+   "uzak": false,
+   "panorama": 2,
+   "kapsama": 0.71,
+   "numara": [
+    9,
+    14
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 357,
+   "etkinlik": 8,
+   "mekan": 8,
+   "cekirdekte": 3,
+   "ad_punto": 28,
+   "sigdi": false,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar",
+    "Ataşehir"
+   ],
+   "taraf": "sol",
+   "pencere_km": 22.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 108,
+   "etkinlik": 3,
+   "ilce": 3,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "seyrek slayt: diger 3 kayıt (eşik 4); az adaylı gün tasarımı gerekiyor",
+  "04-anadolu-harita: içerik alana sığmadı"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 321
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 464,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 443
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 345
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 331
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 135
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 464,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 3821,
+  "sure_sn": 13.7,
+  "one_cikan": [
+   "Yeni Yıl Konseri - İstanbul DOB",
+   "Gölge",
+   "Jen Sessions",
+   "Mozaik Mumluk Atölyesi",
+   "Bir Ziyaret"
+  ],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "strolling-stripes.mp3"
+ }
+}
