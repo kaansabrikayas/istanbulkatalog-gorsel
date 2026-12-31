@@ -1,0 +1,438 @@
+{
+ "tarih": "2027-01-03",
+ "gun": "Pazar 3 Ocak",
+ "stil": "simdiki",
+ "slaytlar": [
+  {
+   "dosya": "01-kapak.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 332,
+   "sol": 5,
+   "sag": 4,
+   "dis": 4,
+   "atilan": 0,
+   "sira": [
+    {
+     "ad": "Masal",
+     "saat": "13:00",
+     "mekan": "Üsküdar Musahipzade Celal Sahnesi",
+     "mekan_anahtar": "uskudar-musahipzade-celal-sahnesi"
+    },
+    {
+     "ad": "Sesler Ülkesi",
+     "saat": "13:00",
+     "mekan": "Ümraniye Sahnesi",
+     "mekan_anahtar": "umraniye-sahnesi"
+    },
+    {
+     "ad": "Ketçaplı Spagetti",
+     "saat": "13:00",
+     "mekan": "Kağıthane Sadabad Sahnesi",
+     "mekan_anahtar": "kagithane-sadabad-sahnesi"
+    },
+    {
+     "ad": "ŞEREFE!",
+     "saat": "15:00",
+     "mekan": "Mecidiyeköy Stüdyo Sahne (80)",
+     "mekan_anahtar": "mecidiyekoy-studyo-sahne-80"
+    },
+    {
+     "ad": "Mozaik Mumluk Atölyesi",
+     "saat": "18:00",
+     "mekan": "Bağımsız Sanat Vakfı",
+     "mekan_anahtar": "bagimsiz-sanat-vakfi"
+    },
+    {
+     "ad": "Sevdalı Bulut",
+     "saat": "13:00",
+     "mekan": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "mekan_anahtar": "muze-gazhane-prof-dr-sevda-sener-sahnesi"
+    },
+    {
+     "ad": "Merhaba Çocuk",
+     "saat": "15:00",
+     "mekan": "İstanbul Kongre Merkezi",
+     "mekan_anahtar": "istanbul-kongre-merkezi"
+    },
+    {
+     "ad": "Keloğlan - Yeni Yıla Özel",
+     "saat": "15:00",
+     "mekan": "Barış Manço Kültür Merkezi",
+     "mekan_anahtar": "baris-manco-kultur-merkezi"
+    },
+    {
+     "ad": "Fındıkkıran Bale",
+     "saat": "18:00",
+     "mekan": "Kadıköy Belediyesi Süreyya Operası",
+     "mekan_anahtar": "kadikoy-belediyesi-sureyya-operasi"
+    },
+    {
+     "ad": "Küçük Dağcılar Alpler’de (6-9 Yaş)",
+     "saat": "14:00",
+     "mekan": "Borusan Contemporary",
+     "mekan_anahtar": "borusan-contemporary"
+    },
+    {
+     "ad": "Renk ve Dokunun Hafızası (4-6 Yaş ) - Yetişkin Eşliğinde",
+     "saat": "12:00",
+     "mekan": "Borusan Contemporary",
+     "mekan_anahtar": "borusan-contemporary"
+    },
+    {
+     "ad": "Çellistanbul",
+     "saat": "16:00",
+     "mekan": "Hara İstanbul",
+     "mekan_anahtar": "hara-istanbul"
+    },
+    {
+     "ad": "Geçmişten Günümüze 90'lar 2000'ler Türkçe Pop - DJ İsmail Yıldız",
+     "saat": "21:00",
+     "mekan": "Hayal Kahvesi Emaar",
+     "mekan_anahtar": "hayal-kahvesi-emaar"
+    }
+   ],
+   "geometri": {
+    "kartlar": [
+     {
+      "no": 5,
+      "cizgi": 0,
+      "x": 10,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 4,
+      "cizgi": 1,
+      "x": 10,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 3,
+      "cizgi": 2,
+      "x": 10,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 1,
+      "cizgi": 3,
+      "x": 10,
+      "y": 120,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 2,
+      "cizgi": 4,
+      "x": 10,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 9,
+      "cizgi": 5,
+      "x": 730,
+      "y": 800,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 8,
+      "cizgi": 6,
+      "x": 730,
+      "y": 630,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 7,
+      "cizgi": 7,
+      "x": 730,
+      "y": 460,
+      "w": 340,
+      "h": 166
+     },
+     {
+      "no": 6,
+      "cizgi": 8,
+      "x": 730,
+      "y": 290,
+      "w": 340,
+      "h": 166
+     }
+    ],
+    "igneler": [
+     {
+      "no": 5,
+      "x": 332,
+      "y": 749,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 4,
+      "x": 409,
+      "y": 540,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 3,
+      "x": 346,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 1,
+      "x": 484,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 2,
+      "x": 380,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 9,
+      "x": 662,
+      "y": 938,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 8,
+      "x": 628,
+      "y": 930,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 7,
+      "x": 450,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     },
+     {
+      "no": 6,
+      "x": 415,
+      "y": 482,
+      "w": 38,
+      "h": 38
+     }
+    ],
+    "satirlar": [
+     {
+      "no": 10,
+      "x": 36,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 11,
+      "x": 556,
+      "y": 1044,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 12,
+      "x": 36,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     },
+     {
+      "no": 13,
+      "x": 556,
+      "y": 1156,
+      "w": 488,
+      "h": 108
+     }
+    ]
+   }
+  },
+  {
+   "dosya": "02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 366,
+   "etkinlik": 6,
+   "mekan": 6,
+   "cekirdekte": 1,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Fatih",
+    "Beyoğlu"
+   ],
+   "taraf": "sol",
+   "pencere_km": 8.0,
+   "uzak": true,
+   "panorama": 1,
+   "kapsama": 0.7,
+   "numara": [
+    1,
+    6
+   ]
+  },
+  {
+   "dosya": "03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 268,
+   "etkinlik": 4,
+   "mekan": 3,
+   "cekirdekte": 1,
+   "ad_punto": 38,
+   "sigdi": true,
+   "ilceler": [
+    "Şişli",
+    "Sarıyer"
+   ],
+   "taraf": "sag",
+   "pencere_km": 8.0,
+   "uzak": true,
+   "panorama": 2,
+   "kapsama": 0.7,
+   "numara": [
+    7,
+    10
+   ]
+  },
+  {
+   "dosya": "04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 358,
+   "etkinlik": 7,
+   "mekan": 7,
+   "cekirdekte": 4,
+   "ad_punto": 32,
+   "sigdi": true,
+   "ilceler": [
+    "Kadıköy",
+    "Üsküdar",
+    "Ataşehir"
+   ],
+   "taraf": "sol",
+   "pencere_km": 15.0,
+   "uzak": true
+  },
+  {
+   "dosya": "05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1350
+   ],
+   "kb": 79,
+   "etkinlik": 2,
+   "ilce": 2,
+   "satir": 128,
+   "sigdi": true
+  }
+ ],
+ "uyarilar": [
+  "görsel indirilemedi: Çellistanbul",
+  "görsel indirilemedi: Fındıkkıran Bale",
+  "görsel indirilemedi: Bremen Mızıkacıları Pariste",
+  "görsel indirilemedi: Kaptan Amca ve Tayfası",
+  "görsel indirilemedi: Karlar Ülkesi Kış Kutlaması",
+  "görsel indirilemedi: Fındıkkıran Bale",
+  "görsel indirilemedi: Çellistanbul",
+  "seyrek slayt: diger 2 kayıt (eşik 4); az adaylı gün tasarımı gerekiyor"
+ ],
+ "story": {
+  "dosya": "story.jpg",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 315
+ },
+ "story_seti": [
+  {
+   "dosya": "story.mp4",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 457,
+   "sure_sn": 7.9
+  },
+  {
+   "dosya": "story-02-avrupa-harita-1.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 338
+  },
+  {
+   "dosya": "story-03-avrupa-harita-2.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 261
+  },
+  {
+   "dosya": "story-04-anadolu-harita.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 331
+  },
+  {
+   "dosya": "story-05-diger-ilceler.jpg",
+   "boyut": [
+    1080,
+    1920
+   ],
+   "kb": 109
+  }
+ ],
+ "story_video": {
+  "dosya": "story.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 457,
+  "sure_sn": 7.9
+ },
+ "reel": {
+  "dosya": "reel.mp4",
+  "boyut": [
+   1080,
+   1920
+  ],
+  "kb": 591,
+  "sure_sn": 4.2,
+  "one_cikan": [],
+  "kapak": "reel-kapak.jpg",
+  "muzik": "neo-soul-guitar.mp3"
+ }
+}
